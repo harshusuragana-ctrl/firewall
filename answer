@@ -1,0 +1,53 @@
+1. What is a firewall?
+
+A firewall is a security tool (software, hardware, or both) that monitors and controls incoming and outgoing network traffic based on predefined security rules. Its main purpose is to block unauthorized access while allowing legitimate communication.
+ 2. What are the types of firewalls?
+
+Common types include:
+
+Packet-Filtering Firewall – Checks packets based on IP, port, and protocol.
+
+Stateful Inspection Firewall – Tracks active connections and only allows related traffic.
+
+Proxy Firewall – Acts as an intermediary between users and the internet.
+
+Next-Generation Firewall (NGFW) – Includes features like intrusion prevention and deep packet inspection.
+
+Application-Level Firewall – Filters traffic for specific applications or services.
+
+ 3. What is the difference between a hardware firewall and a software firewall?
+Type	Description	Usage
+Hardware Firewall	Physical device placed between the network and gateway	Used in organizations for entire networks
+Software Firewall	Installed on individual devices	Protects single computers or servers
+ 4. What is Stateful Inspection?
+
+Stateful Inspection (Dynamic Packet Filtering) tracks the state of active network connections. It inspects not only packet headers but also whether the traffic matches an existing, legitimate session before allowing it.
+
+ 5. What is a default policy in firewall configuration
+A default policy is the action applied to all traffic that doesn't match any specific rule. It is usually set to either:
+
+Default Allow – Permit traffic unless denied.
+
+Default Deny – Block traffic unless explicitly allowed (more secure).
+
+ 6. What is a firewall rule?
+
+A firewall rule is a security instruction that defines what traffic to allow or block. Rules usually include parameters like source IP, destination IP, protocol, and port number.
+
+ 7. What is the difference between inbound and outbound rules?
+
+Inbound Rules: Control traffic coming into a device or network.
+
+Outbound Rules: Control traffic going out from a device or network.
+
+ 8. What is a DMZ in firewall configuration?
+
+DMZ (Demilitarized Zone) is a separate network segment that hosts public-facing services (e.g., web or mail servers). It isolates these services from the internal network to reduce risk if they are compromised.
+
+ 9. What is port blocking?
+
+Port blocking is a firewall technique that prevents traffic from using specific network ports. This helps stop unwanted services, malware communication, or unauthorized access.
+
+ 10. What is NAT in relation to firewalls?
+
+NAT (Network Address Translation) hides internal IP addresses by translating them to a public IP. Firewalls often use NAT to secure internal devices and manage traffic between private and public networks.
